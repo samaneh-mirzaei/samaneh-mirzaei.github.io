@@ -2,35 +2,38 @@
 // Leave issuer / date / verifyUrl as null to show the dashed placeholders.
 export const CERTIFICATES = [
 	{
-		title: "Python Kaggle",
+		title: "Kaggle — Python",
+		titleKey: "d.cert.kagglePython",
 		kind: "cert",
 		image: {
 			src: "assets/certificates/python-kaggle.png",
 			alt: "Kaggle Python course certificate",
 		},
-		issuer: null,
+		issuer: "Kaggle",
 		date: null,
 		verifyUrl: null,
 	},
 	{
-		title: "Python To Industry",
+		title: "Fakhra — Python to Industry",
+		titleKey: "d.cert.fakhraPython",
 		kind: "cert",
 		image: {
 			src: "assets/certificates/ai-dl-ml-bootcamp.jpg",
 			alt: "Certificate for the Python To Industry course",
 		},
-		issuer: null,
+		issuer: "Fakhra Science and Technology Ecosystem",
 		date: null,
 		verifyUrl: null,
 	},
 	{
-		title: "Deep Learning Kaggle",
+		title: "Kaggle — Deep Learning",
+		titleKey: "d.cert.kaggleDeepLearning",
 		kind: "cert",
 		image: {
 			src: "assets/certificates/deep-learning-kaggle.png",
 			alt: "Kaggle Deep Learning course certificate",
 		},
-		issuer: null,
+		issuer: "Kaggle",
 		date: null,
 		verifyUrl: null,
 	},

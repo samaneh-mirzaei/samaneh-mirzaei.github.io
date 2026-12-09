@@ -3,6 +3,9 @@
 import { CONFIG } from "../config.js";
 
 export const EN = {
+"d.cert.kaggleDeepLearning":"Kaggle — Deep Learning",
+"d.cert.fakhraPython":"Fakhra — Python to Industry",
+"d.cert.kagglePython":"Kaggle — Python",
 "d.l.badge":"Badge",
 "d.badge.aiFluency":"Anthropic — AI Fluency: Framework and foundations",
 "d.badge.pdf":"View badge (PDF)",

@@ -2,6 +2,9 @@
 import { CONFIG } from "../config.js";
 
 export const FA = {
+"d.cert.kaggleDeepLearning":"کگل (Kaggle) — یادگیری عمیق",
+"d.cert.fakhraPython":"فخرا — از پایتون تا صنعت",
+"d.cert.kagglePython":"کگل (Kaggle) — پایتون",
 "d.l.badge":"نشان",
 "d.badge.aiFluency":"انتروپیک (Anthropic) — تسلط بر هوش مصنوعی: چارچوب و مبانی",
 "d.badge.pdf":"مشاهده نشان (PDF)",
