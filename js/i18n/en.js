@@ -4,7 +4,7 @@ import { CONFIG } from "../config.js";
 
 export const EN = {
 "d.l.badge":"Badge",
-"d.badge.aiFluency":"AI Fluency: Framework and foundations",
+"d.badge.aiFluency":"Anthropic — AI Fluency: Framework and foundations",
 "d.badge.pdf":"View badge (PDF)",
 "d.badge.verify":"Verify badge",
 "art.cat.role":"Animator",

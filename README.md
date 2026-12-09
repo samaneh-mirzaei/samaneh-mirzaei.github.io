@@ -128,4 +128,4 @@ This repository targets GitHub Pages at [samaneh-mirzaei.github.io](https://sama
 
 The design polish used [unslop](https://heydamir.design/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), licensed under CC BY 4.0. Vazirmatn is bundled locally for typography. Other project screenshots and certificate images retain their applicable rights. No repository-wide LICENSE file is currently included.
 
-The Certificates & badges section includes the Claude Academy AI Fluency badge, its original PDF, a rendered thumbnail, and the issuer verification link.
+The Certificates & badges section includes the Anthropic / Claude Academy AI Fluency badge, its original PDF, a rendered thumbnail, and the issuer verification link.

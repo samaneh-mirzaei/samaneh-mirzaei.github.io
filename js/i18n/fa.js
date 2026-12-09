@@ -3,7 +3,7 @@ import { CONFIG } from "../config.js";
 
 export const FA = {
 "d.l.badge":"نشان",
-"d.badge.aiFluency":"تسلط بر هوش مصنوعی: چارچوب و مبانی",
+"d.badge.aiFluency":"انتروپیک (Anthropic) — تسلط بر هوش مصنوعی: چارچوب و مبانی",
 "d.badge.pdf":"مشاهده نشان (PDF)",
 "d.badge.verify":"اعتبارسنجی نشان",
 "art.cat.role":"انیماتور",
