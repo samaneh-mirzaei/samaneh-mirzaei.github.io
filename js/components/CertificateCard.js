@@ -7,7 +7,7 @@ import { MetaList } from "./MetaList.js";
 import { Placeholder } from "./Placeholder.js";
 
 /** One certificate / course / achievement (data/certificates.js). */
-export function CertificateCard({ title, kind, image, issuer, date, verifyUrl }) {
+export function CertificateCard({ title, titleKey, kind, image, issuer, date, verifyUrl, documentUrl }) {
 	const kindKey = CERTIFICATE_KIND_KEYS[kind] || CERTIFICATE_KIND_KEYS.cert;
 	const valueOrPlaceholder = (value, key = "d.ph.value") =>
 		value ? escapeHtml(value) : Placeholder(key);
@@ -18,7 +18,8 @@ export function CertificateCard({ title, kind, image, issuer, date, verifyUrl })
 		children: `
 ${image ? Thumb(image) : ""}
 <p class="kind" ${i18n(kindKey)}>${en(kindKey)}</p>
-<h3>${escapeHtml(title)}</h3>
+<h3 ${titleKey ? i18n(titleKey) : ""}>${titleKey ? en(titleKey) : escapeHtml(title)}</h3>
+${documentUrl ? `<div class="certificate-links"><a href="${escapeHtml(documentUrl)}" target="_blank" rel="noopener noreferrer" ${i18n("d.badge.pdf")}>${en("d.badge.pdf")}</a>${verifyUrl ? `<a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener noreferrer" ${i18n("d.badge.verify")}>${en("d.badge.verify")}</a>` : ""}</div>` : ""}
 ${MetaList([
 	// { labelKey: "d.issuer", value: valueOrPlaceholder(issuer) },
 	// { labelKey: "d.date", value: valueOrPlaceholder(date) }, // commented out by request

@@ -34,9 +34,20 @@ export const CERTIFICATES = [
 		date: null,
 		verifyUrl: null,
 	},
+  {
+    title: "AI Fluency: Framework and foundations",
+    titleKey: "d.badge.aiFluency",
+    kind: "badge",
+    image: { src: "assets/certificates/ai-fluency-framework-foundations.png", alt: "Claude Academy AI Fluency course completion badge awarded to Samaneh Mirzaei" },
+    issuer: "Claude Academy",
+    date: "2026-12-09",
+    documentUrl: "assets/certificates/ai-fluency-framework-foundations.pdf",
+    verifyUrl: "https://academy.claude.com/verify/6f570d1ac2a7012d61b05d25b6f7ce0a",
+  },
 ];
 
 export const CERTIFICATE_KIND_KEYS = {
+  badge: "d.l.badge",
 	cert: "d.l.cert",
 	course: "d.l.course",
 	achievement: "d.l.ach",

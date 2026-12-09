@@ -2,6 +2,10 @@
 import { CONFIG } from "../config.js";
 
 export const FA = {
+"d.l.badge":"نشان",
+"d.badge.aiFluency":"تسلط بر هوش مصنوعی: چارچوب و مبانی",
+"d.badge.pdf":"مشاهده نشان (PDF)",
+"d.badge.verify":"اعتبارسنجی نشان",
 "art.cat.role":"انیماتور",
 "art.render.role":"هنرمند سه‌بعدی",
 "projects.ai":"هوش مصنوعی و یادگیری ماشین",
@@ -101,7 +105,7 @@ export const FA = {
 	"nav.home": "خانه",
 	"nav.projects": "پروژه‌ها",
 	"nav.cases": "مطالعه‌های موردی",
-	"nav.learning": "یادگیری",
+	"nav.learning": "گواهی‌نامه‌ها و نشان‌ها",
 	"about.more": "مشاهده پروژه‌ها ←",
 
 	// ----- details.html -----
@@ -143,8 +147,8 @@ export const FA = {
 	"d.approach": "رویکرد",
 	"d.impl": "پیاده‌سازی",
 	"d.results": "نتایج",
-	"d.learning.title": "گواهی‌نامه‌ها و یادگیری",
-	"d.learning.lede": "گواهی‌نامه‌ها، دوره‌ها، کارگاه‌ها و دستاوردهای یادگیری.",
+	"d.learning.title": "گواهی‌نامه‌ها و نشان‌ها",
+	"d.learning.lede": "گواهی‌نامه‌ها و نشان‌های دوره‌ها و برنامه‌های آموزشی",
 	"d.l.cert": "گواهی‌نامه",
 	"d.l.course": "دوره یا کارگاه",
 	"d.l.ach": "دستاورد یادگیری",

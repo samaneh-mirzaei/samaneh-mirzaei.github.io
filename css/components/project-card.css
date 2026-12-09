@@ -137,3 +137,5 @@
 }
 
 #learning .proj-grid { grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-rows:1fr; }
+
+.certificate-links { display:flex; flex-wrap:wrap; gap:12px; font-size:14px; margin-block-start:auto; }

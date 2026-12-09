@@ -3,6 +3,10 @@
 import { CONFIG } from "../config.js";
 
 export const EN = {
+"d.l.badge":"Badge",
+"d.badge.aiFluency":"AI Fluency: Framework and foundations",
+"d.badge.pdf":"View badge (PDF)",
+"d.badge.verify":"Verify badge",
 "art.cat.role":"Animator",
 "art.render.role":"3D artist",
 "projects.ai":"AI & machine learning",
@@ -72,7 +76,7 @@ export const EN = {
 	"nav.resume": "Resume",
 	"nav.projects": "Projects",
 	"nav.cases": "Case studies",
-	"nav.learning": "Learning",
+	"nav.learning": "Certificates & badges",
 	"theme.label": "Theme",
 
 	// ----- Hero -----
@@ -148,8 +152,8 @@ export const EN = {
 	"d.impl": "Implementation",
 	"d.results": "Results",
 
-	"d.learning.title": "Certificates & learning",
-	"d.learning.lede": "Certificates, courses, workshops, and learning achievements.",
+	"d.learning.title": "Certificates & badges",
+	"d.learning.lede": "Certificates and badges from courses and learning programs",
 	"d.l.cert": "Certificate",
 	"d.l.course": "Course or workshop",
 	"d.l.ach": "Learning achievement",

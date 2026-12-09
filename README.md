@@ -32,7 +32,7 @@ The 3D & animation block is nested inside Projects on the homepage. It includes 
 
 ## Pages and projects
 
-The homepage contains the introduction, About, Skills, Projects, Certificates & learning, Resume, and Contact sections. `details.html` is a legacy redirect to the homepage; existing section hashes are preserved. Optional case studies can be enabled through `FEATURES.caseStudies` in `js/config.js`.
+The homepage contains the introduction, About, Skills, Projects, Certificates & badges, Resume, and Contact sections. `details.html` is a legacy redirect to the homepage; existing section hashes are preserved. Optional case studies can be enabled through `FEATURES.caseStudies` in `js/config.js`.
 
 The shared project data currently includes:
 
@@ -127,3 +127,5 @@ This repository targets GitHub Pages at [samaneh-mirzaei.github.io](https://sama
 ## Credits
 
 The design polish used [unslop](https://heydamir.design/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), licensed under CC BY 4.0. Vazirmatn is bundled locally for typography. Other project screenshots and certificate images retain their applicable rights. No repository-wide LICENSE file is currently included.
+
+The Certificates & badges section includes the Claude Academy AI Fluency badge, its original PDF, a rendered thumbnail, and the issuer verification link.
