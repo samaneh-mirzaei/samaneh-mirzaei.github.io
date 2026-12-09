@@ -47,6 +47,19 @@ export const CERTIFICATES = [
     documentUrl: "assets/certificates/ai-fluency-framework-foundations.pdf",
     verifyUrl: "https://academy.claude.com/verify/6f570d1ac2a7012d61b05d25b6f7ce0a",
   },
+  {
+    "title": "OpenAI Academy — Agents and Workflows",
+    "titleKey": "d.badge.agentsWorkflows",
+    "kind": "badge",
+    "image": {
+      "src": "assets/certificates/openai-agents-and-workflows.png",
+      "alt": "OpenAI Academy Agents and Workflows badge awarded to Samaneh Mirzaei"
+    },
+    "issuer": "OpenAI Academy",
+    "date": "2026-12-09",
+    "expiresOn": "2027-06-09",
+    "verifyUrl": "https://oaiacademy.credential.net/6e147f30-4a04-45bd-bde0-9440c6384c35"
+  },
 ];
 
 export const CERTIFICATE_KIND_KEYS = {

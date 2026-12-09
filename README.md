@@ -131,3 +131,5 @@ The design polish used [unslop](https://heydamir.design/unslop) by Damir Sokolov
 The Certificates & badges section includes the Anthropic / Claude Academy AI Fluency badge, its original PDF, a rendered thumbnail, and the issuer verification link.
 
 Certificate titles identify their issuers (Kaggle, Fakhra, and Anthropic) in both English and Persian.
+
+The OpenAI Academy **Agents and Workflows** badge includes official artwork and a public credential verification link.

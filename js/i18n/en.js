@@ -3,6 +3,7 @@
 import { CONFIG } from "../config.js";
 
 export const EN = {
+"d.badge.agentsWorkflows":"OpenAI Academy — Agents and Workflows",
 "d.cert.kaggleDeepLearning":"Kaggle — Deep Learning",
 "d.cert.fakhraPython":"Fakhra — Python to Industry",
 "d.cert.kagglePython":"Kaggle — Python",

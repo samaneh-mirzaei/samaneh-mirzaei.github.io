@@ -2,6 +2,7 @@
 import { CONFIG } from "../config.js";
 
 export const FA = {
+"d.badge.agentsWorkflows":"آکادمی OpenAI — عامل‌ها و گردش‌کارها",
 "d.cert.kaggleDeepLearning":"کگل (Kaggle) — یادگیری عمیق",
 "d.cert.fakhraPython":"فخرا — از پایتون تا صنعت",
 "d.cert.kagglePython":"کگل (Kaggle) — پایتون",
